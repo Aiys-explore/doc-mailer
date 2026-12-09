@@ -1,4 +1,14 @@
-# 文档分发助手（doc-mailer）
+<p><img src="docs/media/cover.png" alt="Doc Mailer 实际界面与工作流程"></p>
+
+# Doc Mailer · 文档分发
+
+一批文件，逐封准备。收件人表 + Word / PDF 等源文件 → 专属附件 / Outlook 草稿。
+
+[下载 Windows 版](https://github.com/Aiys-explore/doc-mailer/releases) · [交互式界面介绍](https://aiys-explore.github.io/xb-workbench/#mail) · [截图与操作步骤](docs/workflow.md)
+
+## 断网和普通 Windows 账户
+
+从 Releases 下载完整便携版，解压到当前用户能写入的文件夹，运行 `app/start.bat`。断网时可维护收件人、预生成模板正文与处理本地 PDF。桌面 Office 转档和经典 Outlook 草稿依赖本机对应应用。邮箱同步和手动发送需要可用的邮件服务。
 
 面向任何"给一批外部收件人分发机密文件"场景的一站式工具：**给每位收件人生成专属水印加密 PDF，并自动创建 Outlook 草稿**（只建草稿、绝不自动发送）。适用客户交付、股东/投资人函件、合作方资料分发等。
 
